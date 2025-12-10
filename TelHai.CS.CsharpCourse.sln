@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Telhai.CS.CsharpCourse.04_A
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Telhai.CS.CsharpCourse.05_Wpflinq", "Telhai.CS.CsharpCourse.05_Wpflinq\Telhai.CS.CsharpCourse.05_Wpflinq.csproj", "{53F7C314-A8FB-4D3E-BF51-961577A8A4FD}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelHai.CS.CsharpCourse.DesignPatterns", "TelHai.CS.CsharpCourse.DesignPatterns\TelHai.CS.CsharpCourse.DesignPatterns.csproj", "{76CE07ED-272F-4740-BE6B-7251297C77DF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{53F7C314-A8FB-4D3E-BF51-961577A8A4FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{53F7C314-A8FB-4D3E-BF51-961577A8A4FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{53F7C314-A8FB-4D3E-BF51-961577A8A4FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76CE07ED-272F-4740-BE6B-7251297C77DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76CE07ED-272F-4740-BE6B-7251297C77DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76CE07ED-272F-4740-BE6B-7251297C77DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76CE07ED-272F-4740-BE6B-7251297C77DF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
