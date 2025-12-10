@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Telhai.CS.sharpCourse.Services", "firstclass\Telhai.CS.sharpCourse.Services.csproj", "{765854E0-DD03-4591-98E3-93252F262E7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Telhai.CS.CsharpCourse.02_DataTypes", "Telhai.CS.CsharpCourse.02_DataTypes\Telhai.CS.CsharpCourse.02_DataTypes.csproj", "{F32B0C55-12FF-45C3-A2DF-2541C43EDCFB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Telhai.CS.CsharpCourse.04_Abstraction", "Telhai.CS.CsharoCourse.04_Polymorphism\Telhai.CS.CsharpCourse.04_Abstraction.csproj", "{C53BF0EA-C956-401F-8FEA-D62CE466C9B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Telhai.CS.CsharpCourse.05_Wpflinq", "Telhai.CS.CsharpCourse.05_Wpflinq\Telhai.CS.CsharpCourse.05_Wpflinq.csproj", "{53F7C314-A8FB-4D3E-BF51-961577A8A4FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{765854E0-DD03-4591-98E3-93252F262E7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{765854E0-DD03-4591-98E3-93252F262E7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{765854E0-DD03-4591-98E3-93252F262E7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{765854E0-DD03-4591-98E3-93252F262E7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F32B0C55-12FF-45C3-A2DF-2541C43EDCFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F32B0C55-12FF-45C3-A2DF-2541C43EDCFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F32B0C55-12FF-45C3-A2DF-2541C43EDCFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F32B0C55-12FF-45C3-A2DF-2541C43EDCFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C53BF0EA-C956-401F-8FEA-D62CE466C9B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C53BF0EA-C956-401F-8FEA-D62CE466C9B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C53BF0EA-C956-401F-8FEA-D62CE466C9B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C53BF0EA-C956-401F-8FEA-D62CE466C9B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53F7C314-A8FB-4D3E-BF51-961577A8A4FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53F7C314-A8FB-4D3E-BF51-961577A8A4FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53F7C314-A8FB-4D3E-BF51-961577A8A4FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53F7C314-A8FB-4D3E-BF51-961577A8A4FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01C2E9F7-4799-43EE-AC63-02CD23537510}
+	EndGlobalSection
+EndGlobal
