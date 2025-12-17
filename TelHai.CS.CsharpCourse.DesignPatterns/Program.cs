@@ -29,6 +29,14 @@ namespace TelHai.CS.CsharpCourse.DesignPatterns
 
             //Console.Write("Client: I don't need to check the components classes even when managing the tree:\n");
             //client.ClientCode2(tree, leaf);
+            string userName = Environment.UserName;
+            string mechineName = Environment.MachineName;
+            string osVersion = Environment.OSVersion.ToString();
+
+            Console.WriteLine($"Current User: {userName}");
+            Console.WriteLine($"Current Mechine: {mechineName}");
+            Console.WriteLine($"Current OsVersion: {osVersion}");
+            Console.WriteLine("--------------------");
             CompositeElement root = new CompositeElement("Picture");
             root.Add(new PrimitiveElement("Red Line"));
             root.Add(new PrimitiveElement("Blue Circle"));
